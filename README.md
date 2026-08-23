@@ -1,6 +1,6 @@
 # ENTSO-E Germany–Spain Hourly Electricity Market Dataset (2021–2025)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo...svg)](https://doi.org/10.5281/zenodo.22070470)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22070470.svg)](https://doi.org/10.5281/zenodo.22070470)
 
 ## Overview
 

@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata below."
+type: dataset
+title: "ENTSO-E Germany-Spain Hourly Electricity Market Dataset (2021-2025)"
+version: 1.0.0
+date-released: "2026-08-23"
+license: CC-BY-4.0
+repository-code: "https://github.com/REPLACE_WITH_YOUR_GITHUB_USERNAME/REPLACE_WITH_REPO_NAME"
+authors:
+  - family-names: Akter
+    given-names: Ashrafi
+    affiliation: "Ahsanullah University of Science and Technology, Bangladesh"
+  - family-names: Yousuf
+    given-names: "Kayes Bin"
+    affiliation: "Islamic University of Technology, Bangladesh"
+  - family-names: Tanmoy
+    given-names: "Sakib Nawar"
+    affiliation: "Khulna University of Engineering and Technology, Bangladesh"
+  - family-names: Noor
+    given-names: "Hadid Ahmed"
+    affiliation: "Islamic University of Technology, Bangladesh"
+  - family-names: Ahmed
+    given-names: Ashik
+    affiliation: "Islamic University of Technology, Bangladesh"
+preferred-citation:
+  type: article
+  title: "Renewable Energy Penetration, Merit-Order Price Suppression, and Flexibility Stress in European Electricity Markets: A Five-Year Integrated Econometric and Machine Learning Analysis of Germany and Spain"
+  authors:
+    - family-names: Akter
+      given-names: Ashrafi
+    - family-names: Yousuf
+      given-names: "Kayes Bin"
+    - family-names: Tanmoy
+      given-names: "Sakib Nawar"
+    - family-names: Noor
+      given-names: "Hadid Ahmed"
+    - family-names: Ahmed
+      given-names: Ashik
+  journal: "Applied Energy"
+  status: submitted
